@@ -1,0 +1,17 @@
+{
+  "eventName": "○○ 네트워킹 데이",
+  "tagline": "함께하는 특별한 하루",
+  "date": "2026년 7월 5일 (일)",
+  "time": "오후 2시 ~ 6시",
+  "location": "○○ 센터 3층 홀",
+  "highlights": ["전문 강연 2세션", "네트워킹 타임", "경품 추첨"],
+  "schedule": [
+    { "time": "14:00", "title": "개회 및 참가자 소개" },
+    { "time": "14:30", "title": "기조강연: ○○" },
+    { "time": "15:30", "title": "워크숍 및 그룹 활동" },
+    { "time": "16:30", "title": "네트워킹 타임" },
+    { "time": "17:30", "title": "경품 추첨 및 마무리" }
+  ],
+  "applyUrl": "https://forms.gle/yourlink",
+  "contact": { "email": "your@email.com", "phone": "010-0000-0000" }
+}
